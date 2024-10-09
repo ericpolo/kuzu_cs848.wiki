@@ -7,6 +7,6 @@ Feel free to add more pages to this home page.
 
 1. Mingkun's Investigations
 
-[Tuple Insertion Investigation](https://github.com/ericpolo/kuzu_cs848/wiki/Tuple-Insertion-Investigation)
+    [Tuple Insertion Investigation](https://github.com/ericpolo/kuzu_cs848/wiki/Tuple-Insertion-Investigation)
 
 2. Mayank's investigations
