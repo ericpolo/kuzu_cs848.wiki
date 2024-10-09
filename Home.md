@@ -9,4 +9,6 @@ Feel free to add more pages to this home page.
 
     [Tuple Insertion Investigation](https://github.com/ericpolo/kuzu_cs848/wiki/Tuple-Insertion-Investigation)
 
+    [Kuzu Design and Overview](https://www.cidrdb.org/cidr2023/papers/p48-jin.pdf)
+
 2. Mayank's investigations
